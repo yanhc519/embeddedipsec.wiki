@@ -1,6 +1,7 @@
 Welcome to the embeddedipsec wiki!
 
-实现了隧道模式，没有实现传送模式。
+实现了隧道模式，没有实现传送模式;
+实现了ipsec，没有实现ike，但为ike预留了接口。
 代码结构很简单，
 ipsec.c是主函数，但不知道应该在哪儿调用？
 ah.c, esp.c，主要完成ah和esp的封装和解析
